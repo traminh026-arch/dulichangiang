@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Thiên Nhiên An Giang - Khám phá rừng tràm, núi non và vẻ đẹp hoang sơ miền Tây.">
+    <title>Thiên Nhiên An Giang</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/684/684908.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loader">
+    <div class="spinner"></div>
+</div>
+
+<div class="popup" id="promoPopup">
+    <div class="popup-content">
+        <span id="closePopup">&times;</span>
+        <h2>🌿 Khuyến mãi du lịch An Giang!</h2>
+        <p>Giảm 15% tour khám phá thiên nhiên mùa nước nổi.</p>
+    </div>
+</div>
+
+<nav class="navbar">
+    <div class="logo">Thiên Nhiên An Giang</div>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Trang chủ</a></li>
+        <li><a href="#destinations">Địa điểm</a></li>
+        <li><a href="#tours">Tour</a></li>
+        <li><a href="#blog">Khám phá</a></li>
+        <li><a href="#contact">Liên hệ</a></li>
+    </ul>
+    <div class="nav-right">
+        <button id="darkToggle">🌙</button>
+        <div class="menu-toggle" id="menuToggle">☰</div>
+    </div>
+</nav>
+
+<header class="hero" id="home" style="background:url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b') center/cover;">
+    <div class="hero-content">
+        <h1>Khám phá Thiên Nhiên An Giang</h1>
+        <input type="text" id="searchInput" placeholder="Tìm địa điểm...">
+        <button class="btn-primary">Khám phá ngay</button>
+        <div class="counter">
+            <h3><span id="visitorCount">358764</span>+ du khách đã tham quan</h3>
+        </div>
+    </div>
+</header>
+
+<section id="destinations" class="section">
+    <h2>Địa điểm nổi bật</h2>
+    <div class="cards" id="destinationCards"></div>
+</section>
+
+<section id="tours" class="section">
+    <h2>Tour khám phá</h2>
+
+    <div class="filter">
+        <select id="priceFilter">
+            <option value="all">Tất cả</option>
+            <option value="low">Dưới 2 triệu</option>
+            <option value="high">Trên 2 triệu</option>
+        </select>
+
+        <select id="sortPrice">
+            <option value="default">Sắp xếp</option>
+            <option value="asc">Giá tăng</option>
+            <option value="desc">Giá giảm</option>
+        </select>
+    </div>
+
+    <div class="tour-grid" id="tourList"></div>
+</section>
+
+<section id="blog" class="section">
+    <h2>Khám phá An Giang</h2>
+    <div class="blog-grid">
+
+        <div class="blog-card">
+            <img src="https://ik.imagekit.io/tvlk/blog/2017/08/dam-chim-trong-khong-gian-xanh-muot-mat-cua-rung-tram-tra-su8.jpg?tr=q-70,c-at_max,w-1000,h-600">
+            <h3>Rừng Tràm Trà Sư</h3>
+            <p>12/02/2026</p>
+            <p>Thiên đường sinh thái xanh mướt miền Tây.</p>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://langthangangiang.net/wp-content/uploads/2024/08/nuicam-1024x681.jpg">
+            <h3>Núi Cấm</h3>
+            <p>10/02/2026</p>
+            <p>Ngọn núi cao nhất miền Tây Nam Bộ.</p>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://www.vietourist.com.vn/public/frontend/uploads/kceditor/images/lx1641520073.jpg">
+            <h3>Chợ nổi Long Xuyên</h3>
+            <p>08/02/2026</p>
+            <p>Văn hóa sông nước đặc trưng An Giang.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2>Vị trí An Giang</h2>
+    <iframe 
+        src="https://www.google.com/maps?q=An%20Giang&output=embed"
+        width="100%" height="300" style="border:0;" allowfullscreen>
+    </iframe>
+</section>
+
+<footer id="contact">
+    <p>📍 An Giang, Việt Nam</p>
+    <p>📞 0909 888 999</p>
+    <p>© 2026 Thiên Nhiên An Giang</p>
+</footer>
+
+<button id="scrollTop">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
